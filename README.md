@@ -6,7 +6,7 @@
 <br>
 <br>
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=gustavoSutil&bg_color=00000000&color=a7adc6&line=a7adc6&point=a7adc6&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![ ](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gustavoSutil&bg_color=00000000&color=a7adc6&line=a7adc6&point=a7adc6&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <br>
 
